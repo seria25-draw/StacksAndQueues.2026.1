@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StacksAndQueues.Frontend/StacksAndQueues.Frontend.csproj" />
+  <Project Path="StacksAngQueues.Backend/StacksAngQueues.Backend.csproj" />
+</Solution>
