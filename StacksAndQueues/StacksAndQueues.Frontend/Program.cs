@@ -1,7 +1,10 @@
 ﻿using StacksAngQueues.Backend;
 
-var stack = new StacksUsingArray<string>(5);
+var stack = new Stack<string>();
 var option = string.Empty;
+
+
+
 
 do
 {

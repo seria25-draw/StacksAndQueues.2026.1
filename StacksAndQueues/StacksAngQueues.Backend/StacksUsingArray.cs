@@ -1,6 +1,6 @@
 ﻿namespace StacksAngQueues.Backend;
 
-public class StacksUsingArray<T>
+public class StacksUsingArray<T> : IStack<T>
 {
     private T[] _stack;
     private int _top; //total de la fila
@@ -8,7 +8,7 @@ public class StacksUsingArray<T>
     public StacksUsingArray(int capacity)
     {
         _stack = new T[capacity];
-        _top = -1;    
+        _top = -1;
     }
 
     public void Push(T item)
@@ -20,7 +20,7 @@ public class StacksUsingArray<T>
         _stack[++_top] = item;
     }
 
-    public  T Pop()
+    public T Pop()
     {
         if (_top == -1)
         {
